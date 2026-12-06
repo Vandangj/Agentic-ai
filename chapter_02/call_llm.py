@@ -16,8 +16,8 @@ response = client.chat.completions.create(
     messages=[
         {"role": "user", "content": "my name is vandan."}
     ],
-    temperature=0.7,
 )
 
 print(response.choices[0].message.content)
 
+# just takes clients info and prints the llms response to it
