@@ -21,6 +21,3 @@ response = client.chat.completions.create(
 
 print(response.choices[0].message.content)
 
-# Temperature as a parameter decides the randomness of response. 
-# A higher temperature (e.g., 0.8) will make the output more random, 
-# while a lower temperature (e.g., 0.2) will make it more focused and deterministic.
