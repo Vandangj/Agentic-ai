@@ -20,4 +20,4 @@ response = client.chat.completions.create(
 
 print(response.choices[0].message.content)
 
-# just takes clients info and prints the llms response to it
+# just takes clients info and prints the llms response to it 
